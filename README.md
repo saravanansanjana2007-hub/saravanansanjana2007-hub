@@ -6,7 +6,7 @@ ECE student at Kumaraguru College of Technology
 
 ## Projects
 - **Maze Follower Robot**: ESP32, IR sensors, L298N motor driver
-- **Motor Dry-Run Protection**: ESP32, flow sensor, relay
-- **Solar Dryer Controller**: Arduino-based hybrid dryer control
+- **Motor Dry-Run Protection**: using logic gates, water level sensor, relay
+
 
 📫 Reach me: saravanansanjana2007@gmail.com
